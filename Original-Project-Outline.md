@@ -1,7 +1,7 @@
 ## Org name: 
 AiSPI (Animals in Science Policy Institute) 
  
-##Original Contact:
+## Original Contact:
 - By: Emilie McConnachie	
 - On: Late December
 - Via: Email 
